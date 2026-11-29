@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name" translatable="false">Assignment3</string>
+    <!-- 화면 공통 문구 -->
+    <string name="action_back">뒤로</string>
+    <string name="action_home">홈</string>
+    <string name="action_add_favorite">즐겨찾기 추가</string>
+    <string name="action_remove_favorite">즐겨찾기 해제</string>
+    <string name="favorite_on">★</string>
+    <string name="favorite_off">☆</string>
+    <string name="spot_address_format">주소 %1$s</string>
+    <string name="spot_hours_format">영업시간 %1$s</string>
+
+    <!--구역-->
+    <string name="district_yongsan">용산구</string>
+    <string name="district_mullae">문래동</string>
+
+    <!--카테고리-->
+    <string name="category_cafe">카페</string>
+    <string name="category_restaurant">식당</string>
+
+    <!--장소-->
+    <string name="spot_01_cafe_name">킷사고구마</string>
+    <string name="spot_01_cafe_description">푸딩 아라모드로 만나는 디저트의 정석</string>
+    <string name="spot_01_cafe_address">서울 영등포구 경인로77길 19 남성아파트 상가동 2층 2호</string>
+    <string name="spot_01_cafe_hours">13:00-20:00</string>
+
+    <string name="spot_02_cafe_name">스페셜티 스튜디오</string>
+    <string name="spot_02_cafe_description">밀크크레이프와 브라우니의 달콤한 유혹</string>
+    <string name="spot_02_cafe_address">서울 영등포구 도림로139길 4 1층(문래동2가)</string>
+    <string name="spot_02_cafe_hours">12:00-22:00</string>
+
+    <string name="spot_03_cafe_name">카페토요</string>
+    <string name="spot_03_cafe_description">맛있는 음료와 함께하는 휴식 시간</string>
+    <string name="spot_03_cafe_address">서울 영등포구 도림로 436-7 1층 가운데</string>
+    <string name="spot_03_cafe_hours">12:00-20:00</string>
+
+    <string name="spot_04_cafe_name">after work club</string>
+    <string name="spot_04_cafe_description">다양한 음료와 디저트의 조화</string>
+    <string name="spot_04_cafe_address">서울 영등포구 도림로133길 10 1층</string>
+    <string name="spot_04_cafe_hours">13:10-23:10</string>
+
+    <string name="spot_05_cafe_name">레드우드</string>
+    <string name="spot_05_cafe_description">전문가의 설명으로 더 깊은 차의 매력</string>
+    <string name="spot_05_cafe_address">서울 용산구 청파로47길 37-22</string>
+    <string name="spot_05_cafe_hours">12:00-21:00</string>
+
+    <string name="spot_06_cafe_name">킷테</string>
+    <string name="spot_06_cafe_description">집 같은 편안함으로 책 읽는 공간</string>
+    <string name="spot_06_cafe_address">서울 용산구 청파로47가길 9-6 1층</string>
+    <string name="spot_06_cafe_hours">12:00-20:00</string>
+
+
+
+
+
+
+</resources>
