@@ -23,14 +23,16 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import com.example.assignment3.R
-import com.example.assignment3.data.Cafe
+import com.example.assignment3.data.CafeResponse
+import coil.compose.AsyncImage
 
 @Composable
 fun CafeListScreen(
-    cafes: List<Cafe>,
+    cafes: List<CafeResponse>,
     onCafeClick: (Int) -> Unit,
     onFavoriteClick: (Int) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    favoriteIds: Set<Int>
 ) {
     LazyColumn(
         modifier = modifier.fillMaxWidth(),
@@ -44,6 +46,7 @@ fun CafeListScreen(
                 cafe = cafe,
                 onClick = { onCafeClick(cafe.id) },
                 onFavoriteClick = { onFavoriteClick(cafe.id) },
+                isFavorite = cafe.id in favoriteIds,
                 modifier = Modifier.fillMaxWidth()
             )
         }
@@ -52,13 +55,14 @@ fun CafeListScreen(
 
 @Composable
 private fun CafeCard(
-    cafe: Cafe,
+    cafe: CafeResponse,
     onClick: () -> Unit,
     onFavoriteClick: () -> Unit,
+    isFavorite: Boolean,
     modifier: Modifier = Modifier
 ) {
     val favoriteDescription = stringResource(
-        if (cafe.isFavorite) R.string.action_remove_favorite
+        if (isFavorite) R.string.action_remove_favorite
         else R.string.action_add_favorite
     )
 
@@ -70,17 +74,15 @@ private fun CafeCard(
             ),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Image(
-                painter = painterResource(cafe.imageRes),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
+            PlaceImage(
+                imageUrl = cafe.imageUrl,
                 modifier = Modifier.size(
                     dimensionResource(R.dimen.list_thumbnail_size)
                 )
             )
 
             Text(
-                text = stringResource(cafe.nameRes),
+                text = cafe.name,
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.weight(1f)
             )
@@ -92,7 +94,10 @@ private fun CafeCard(
                 }
             ) {
                 Text(
-                    text = if (cafe.isFavorite) "★" else "☆",
+                    text = stringResource(
+                        if (isFavorite) R.string.favorite_on
+                        else R.string.favorite_off
+                    ),
                     style = MaterialTheme.typography.titleLarge
                 )
             }

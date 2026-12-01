@@ -20,11 +20,12 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import com.example.assignment3.R
-import com.example.assignment3.data.District
+import com.example.assignment3.data.DistrictResponse
+import coil.compose.AsyncImage
 
 @Composable
 fun DistrictListScreen(
-    districts: List<District>,
+    districts: List<DistrictResponse>,
     onDistrictClick: (Int) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -47,7 +48,7 @@ fun DistrictListScreen(
 
 @Composable
 private fun DistrictCard(
-    district: District,
+    district: DistrictResponse,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -59,16 +60,14 @@ private fun DistrictCard(
             ),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Image(
-                painter = painterResource(district.imageRes),
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
+            PlaceImage(
+                imageUrl = district.imageUrl,
                 modifier = Modifier.size(
                     dimensionResource(R.dimen.list_thumbnail_size)
                 )
             )
             Text(
-                text = stringResource(district.nameRes),
+                text = district.name,
                 style = MaterialTheme.typography.titleMedium
             )
         }

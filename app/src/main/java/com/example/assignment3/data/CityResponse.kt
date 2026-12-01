@@ -4,14 +4,6 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 @Serializable
-data class DistrictResponse(
-    val id: Int,
-    val name: String,
-    @SerialName("img_src") val imageUrl: String,
-    val spots: List<CafeResponse>
-)
-
-@Serializable
 data class CafeResponse(
     val id: Int,
     val name: String,
@@ -20,3 +12,11 @@ data class CafeResponse(
     val hours: String,
     @SerialName("img_src") val imageUrl: String
 )
+@Serializable
+data class DistrictResponse(
+    val id: Int,
+    val name: String,
+    @SerialName("img_src") val imageUrl: String,
+    val spots: List<CafeResponse>
+)
+

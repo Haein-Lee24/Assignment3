@@ -7,4 +7,11 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="theme_light_primary">#FF6650A4</color>
+    <color name="theme_light_secondary">#FF625B71</color>
+    <color name="theme_light_tertiary">#FF7D5260</color>
+
+    <color name="theme_dark_primary">#FFD0BCFF</color>
+    <color name="theme_dark_secondary">#FFCCC2DC</color>
+    <color name="theme_dark_tertiary">#FFEFB8C8</color>
 </resources>

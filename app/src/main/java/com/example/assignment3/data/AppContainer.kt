@@ -8,7 +8,7 @@ import retrofit2.Retrofit
 
 class DefaultAppContainer {
 
-    val cityApiService: CityApiService by lazy {
+    private val cityApiService: CityApiService by lazy {
         Retrofit.Builder()
             .baseUrl("https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/")
             .addConverterFactory(
@@ -16,5 +16,8 @@ class DefaultAppContainer {
             )
             .build()
             .create(CityApiService::class.java)
+    }
+    val cityRepository: CityRepository by lazy {
+        NetworkCityRepository(cityApiService)
     }
 }

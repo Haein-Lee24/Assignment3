@@ -36,7 +36,7 @@ class MainActivity : ComponentActivity() {
 private fun MyCityHomePreview() {
     Assignment3Theme {
         DistrictListScreen(
-            districts = CityData.districts,
+            districts = emptyList(),
             onDistrictClick = {}
         )
     }

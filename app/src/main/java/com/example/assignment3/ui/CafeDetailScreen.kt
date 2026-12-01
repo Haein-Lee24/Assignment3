@@ -1,6 +1,5 @@
 package com.example.assignment3.ui
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -15,26 +14,22 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.dimensionResource
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.tooling.preview.Preview
 import com.example.assignment3.R
-import com.example.assignment3.data.Cafe
-import com.example.assignment3.data.CityData
-import com.example.assignment3.ui.theme.Assignment3Theme
+import com.example.assignment3.data.CafeResponse
 
 @Composable
 fun CafeDetailScreen(
-    cafe: Cafe,
+    cafe: CafeResponse,
+    isFavorite: Boolean,
     onFavoriteClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val favoriteDescription = stringResource(
-        if (cafe.isFavorite) R.string.action_remove_favorite
+        if (isFavorite) R.string.action_remove_favorite
         else R.string.action_add_favorite
     )
 
@@ -47,10 +42,8 @@ fun CafeDetailScreen(
             dimensionResource(R.dimen.card_padding)
         )
     ) {
-        Image(
-            painter = painterResource(cafe.imageRes),
-            contentDescription = null,
-            contentScale = ContentScale.Crop,
+        PlaceImage(
+            imageUrl = cafe.imageUrl,
             modifier = Modifier
                 .fillMaxWidth()
                 .height(dimensionResource(R.dimen.detail_image_height))
@@ -61,7 +54,7 @@ fun CafeDetailScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = stringResource(cafe.nameRes),
+                text = cafe.name,
                 style = MaterialTheme.typography.headlineSmall,
                 modifier = Modifier.weight(1f)
             )
@@ -74,7 +67,7 @@ fun CafeDetailScreen(
             ) {
                 Text(
                     text = stringResource(
-                        if (cafe.isFavorite) R.string.favorite_on
+                        if (isFavorite) R.string.favorite_on
                         else R.string.favorite_off
                     ),
                     style = MaterialTheme.typography.titleLarge
@@ -83,25 +76,18 @@ fun CafeDetailScreen(
         }
 
         Text(
-            text = stringResource(cafe.descriptionRes),
+            text = cafe.description,
             style = MaterialTheme.typography.bodyLarge
         )
 
         Text(
-            text = stringResource(
-                R.string.spot_address_format,
-                stringResource(cafe.addressRes)
-            ),
+            text = stringResource(R.string.spot_address_format, cafe.address),
             style = MaterialTheme.typography.bodyMedium
         )
 
         Text(
-            text = stringResource(
-                R.string.spot_hours_format,
-                stringResource(cafe.hoursRes)
-            ),
+            text = stringResource(R.string.spot_hours_format, cafe.hours),
             style = MaterialTheme.typography.bodyMedium
         )
     }
 }
-

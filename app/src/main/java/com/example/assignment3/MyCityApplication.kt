@@ -1,4 +1,8 @@
 package com.example.assignment3
 
-class MyCityApplication {
+import android.app.Application
+import com.example.assignment3.data.DefaultAppContainer
+
+class MyCityApplication : Application() {
+    val container = DefaultAppContainer()
 }
