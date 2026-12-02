@@ -10,7 +10,7 @@
         "description": "전문가의 설명으로 더 깊은 차의 매력",
         "address": "서울 용산구 청파로47길 37-22",
         "hours": "12:00-21:00",
-        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/images/spot_05.png"
+        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment4/main/images/spot_05.png"
       },
       {
         "id": 6,
@@ -18,14 +18,14 @@
         "description": "집 같은 편안함으로 책 읽는 공간",
         "address": "서울 용산구 청파로47가길 9-6 1층",
         "hours": "12:00-20:00",
-        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/images/spot_06.png"
+        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment4/main/images/spot_06.png"
       }
     ]
   },
   {
     "id": 2,
     "name": "문래동",
-    "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/images/mullae.png",
+    "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment4/main/images/mullae.png",
     "spots": [
       {
         "id": 1,
@@ -33,7 +33,7 @@
         "description": "푸딩 아라모드로 만나는 디저트의 정석",
         "address": "서울 영등포구 경인로77길 19 남성아파트 상가동 2층 2호",
         "hours": "13:00-20:00",
-        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/images/spot_01.png"
+        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment4/main/images/spot_01.png"
       },
       {
         "id": 2,
@@ -41,7 +41,7 @@
         "description": "밀크크레이프와 브라우니의 달콤한 유혹",
         "address": "서울 영등포구 도림로139길 4 1층(문래동2가)",
         "hours": "12:00-22:00",
-        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/images/spot_02.png"
+        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment4/main/images/spot_02.png"
       },
       {
         "id": 3,
@@ -49,7 +49,7 @@
         "description": "맛있는 음료와 함께하는 휴식 시간",
         "address": "서울 영등포구 도림로 436-7 1층 가운데",
         "hours": "12:00-20:00",
-        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/images/spot_03.png"
+        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignmen4/main/images/spot_03.png"
       },
       {
         "id": 4,
@@ -57,7 +57,7 @@
         "description": "다양한 음료와 디저트의 조화",
         "address": "서울 영등포구 도림로133길 10 1층",
         "hours": "13:10-23:10",
-        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/images/spot_04.png"
+        "img_src": "https://raw.githubusercontent.com/Haein-Lee24/Assignment4/main/images/spot_04.png"
       }
     ]
   }

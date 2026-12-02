@@ -10,7 +10,7 @@ class DefaultAppContainer {
 
     private val cityApiService: CityApiService by lazy {
         Retrofit.Builder()
-            .baseUrl("https://raw.githubusercontent.com/Haein-Lee24/Assignment3/main/")
+            .baseUrl("https://raw.githubusercontent.com/Haein-Lee24/Assignment4/main/")
             .addConverterFactory(
                 Json.asConverterFactory("application/json".toMediaType())
             )
